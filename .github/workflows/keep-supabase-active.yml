@@ -8,6 +8,13 @@ name: Keep Supabase active
 # project URL and anon key straight from js/config.js (already public
 # there) instead of duplicating them, so there's one place to update if
 # they ever change.
+#
+# Separate gotcha, unrelated to Supabase: GitHub disables a repository's
+# *scheduled* workflows after ~60 days with no push to the repo — running on
+# schedule doesn't count as activity for that clock, only commits do. If this
+# repo goes quiet for a couple of months, re-enable this workflow from the
+# Actions tab (or make any small commit) after pushing whatever reactivated
+# it; don't assume "it's been running fine" means it's safe from that.
 
 on:
   schedule:
